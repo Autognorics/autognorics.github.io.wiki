@@ -12,7 +12,7 @@ Some examples of the linear aneural wise systems of information network that sto
 
 Aneural Network System:
 
-<center>![Basic Aneural System](https://github.com/Autognorics/autognorics.github.io/blob/main/pix/bulb.jpg)</center>
+![Basic Aneural System](https://github.com/Autognorics/autognorics.github.io/blob/main/pix/bulb.jpg)
 
 ![Plant Aneural System](https://github.com/Autognorics/autognorics.github.io/blob/main/pix/plant.jpg)
 
