@@ -1,8 +1,8 @@
 In the article "_The robot who didn't know he is Alive!_", Lawsin redefined Aliveness or being alive based on the ability of an organism or machine to self-consume energy.  In human vocabulary, self-consumption of energy means consuming food by eating. In machines, it means self-recharging its battery or power source.
 
-However, although the machine is alive in the previous video, Lawsin argued that definitely it is not aware, conscious, self-cognizant, living, or with life. Based on his work Autognorics, he discovered that for an organism or machine to be AWARE, it needs two things:
+However, although the machine is alive, Lawsin argued that definitely it is not aware, conscious, intuitive, neural, and living. Based on his work Autognorics, he discovered that for an organism or machine to be AWARE, it needs two things:
 
-(1).  It is alive, and;
+(1). It is alive, and;
 (2). It is equipped with intuitive objects.
 
 Intuitive Objects (IOs), or Exyzforms, are natural objects that receive input and transmit output signals. Examples of intuitive objects are the eyes, nose, ears, skin, tongue, and brain. Other exyzforms in the human body that are unfamiliar to most of us are the biological sensor that detects body temperature or the sensor that balances our gait while walking. All these sensors may look different but in reality, they are all one and the same. Technically, they can be classified as Actuators and Collectors devices. However, actuators and collectors are structurally and functionally the same and work much like a radio transmitter and receiver tandem or the classical string telephone system. BTW, the largest sensor in all living things that evolved and eventually created all the other biological sensors is the SKIN. 
