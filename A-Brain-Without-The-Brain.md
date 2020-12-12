@@ -18,7 +18,7 @@ Some examples of the linear aneural wise systems of information network that sto
 
 ![Cobweb Aneural System](https://github.com/Autognorics/autognorics.github.io/blob/main/pix/web.jpg)
 
-
+![Brain Neural System](https://github.com/Autognorics/autognorics.github.io/blob/main/pix/cells.jpg)
 
 
 "Just because you have a brain doesn't mean you are conscious;
