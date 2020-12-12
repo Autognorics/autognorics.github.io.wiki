@@ -48,7 +48,7 @@ In the succeeding articles, the new concepts in the creation of a Living Machine
 1. The Sensoric Awareness of a Machine
 2. The Aneural Consciousness of a Machine
 3. The Algorithmic Intelligence of a Machine
-4. The Information Realization of a Machine
+4. The Neural Acknowledgement of a Machine
 5. Intuitive Object and Embedded Inscription
 6. A Brain without the Brain
 7. The Four Pillars of a Living Machine
