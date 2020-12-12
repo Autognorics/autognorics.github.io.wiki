@@ -1,6 +1,9 @@
 Welcome to the autognorics.github.io wiki!
 
-Many of us think that being Alive, with Life, and Living are all one and the same. But according to Lawsin, the author of the Biotronics Project and developer of Autognorics, they are all different and must be defined separately with distinct meanings. 
+This website rewrites the descriptions of being Alive, Aware, Conscious, Intuitive, Neural, and Living, based on a theory known as the Caveman in the Box. They are redefined to correct the ambiguities about the criteria of life and set the exact paths in creating machine life-forms, not by artificial intelligence nor by machine learning but by aneural autognorics.
+
+Many of us think that being Alive, with Life, and Living are all one and the same. But according to Lawsin, the author of the Biotronics Project and developer of Autognorics, they are all different and must be defined separately with distinctions. 
+
 For a starter, let us examine the basic criteria of Life:
 
 * Living things consume food in the form of energy (eat).
@@ -27,7 +30,7 @@ Thus, when an object self-consumes energy from food, batteries, sunlight, sound,
 
 In this [video](https://www.youtube.com/watch?v=hPgEEafvwsQ&feature=emb_title), the machine is alive because it powers itself by self-consuming energy from external sources. Aside from energy, the machine becomes animated mechanically because of its structure and design. This automated mechanical self-animation is known as Animation Inscripted by Design or A.I.D.  The animation or aliveness is due through energy, animation, and inscriptions.
 
-The machine in the video might be alive, but again it is not living or with life. When its battery receives an infinite constant flow of energy, either by solar panels or charging stations, the machine will always be in motion indefinitely much like the jellyfish ( an animal without a brain, a heart, or blood) that floats aimlessly at sea as it simply continuously reacts unknowingly with its outside world. The jellyfish is alive but without a brain (aneural), a heart (acardial), and blood (ahemial) .
+The machine in the video might be alive, but again it is not living or with life. When its battery receives an infinite constant flow of energy, either by solar panels or charging stations, the machine will always be in motion indefinitely much like the jellyfish ( an animal without a brain, a heart, or blood) that floats aimlessly at sea as it simply continuously reacts unknowingly with its outside world. The jellyfish is alive but without a brain (aneural), a heart (acardial), and blood (anemial).
 
 On top of this, there are other creatures who are:
 
@@ -52,4 +55,4 @@ In the succeeding articles, the new concepts in the creation of a Living Machine
 8. The Making of a Living Machine
 
 
-                "Life is a process. It evolves from being alive to being living." ~ Joey Lawsin
+"Life is a process. It evolves from being alive to being living." ~ Joey Lawsin
