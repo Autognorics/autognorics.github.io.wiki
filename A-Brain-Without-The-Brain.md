@@ -10,6 +10,7 @@ For example, in the Basic Aneural System drawing below, the switch serves as the
 
 Some examples of the linear aneural wise systems of information network that stores and processes information in a queue without a brain and its six major elements are illustrated next:
 
+![Basic Aneural System](https://github.com/Autognorics/autognorics.github.io/blob/main/pix/bulb.jpg)
 Neural Network System:
 
 Aneural Network System:
