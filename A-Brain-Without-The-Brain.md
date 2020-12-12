@@ -14,7 +14,7 @@ Aneural Network System:
 
 <center>![Basic Aneural System](https://github.com/Autognorics/autognorics.github.io/blob/main/pix/bulb.jpg)</center>
 
-
+![Plant Aneural System](https://github.com/Autognorics/autognorics.github.io/blob/main/pix/plant.jpg)
 
 
 
