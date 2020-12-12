@@ -8,15 +8,13 @@ Also, the six major elements of a system can be divided into two parts. The inpu
 
 For example, in the Basic Aneural System drawing below, the switch serves as the collector, the wires as the carrier, and the light bulb as the actuated. The input signal comes from the switch, then flows into the medium, and releases as output (e.g. light). On the other hand, the battery in the illustration serves only as the energy source to make the system alive. Here, the stored information is triggered by an external source, collected as input, processed either on or off, and sent as output without using any neuron or brain. The information is stored and processed in the switch as On or Off. The two units of information can also be represented as 0 or 1, Dit or Dah, Up or Down, Black or white, or shell or twig.
 
-Some examples of the linear aneural wise systems of information network that stores and processes information in a queue without a brain and its six major elements are illustrated next:
-
-Aneural Network System:
+Some examples of the linear aneural wise systems of information network that stores and processes information in a queue without a brain and its six major elements are illustrated below:
 
 ![Basic Aneural System](https://github.com/Autognorics/autognorics.github.io/blob/main/pix/bulb.jpg)
 
 ![Plant Aneural System](https://github.com/Autognorics/autognorics.github.io/blob/main/pix/plant.jpg)
 
-
+![Computer Aneural System](https://github.com/Autognorics/autognorics.github.io/blob/main/pix/cpu.jpg)
 
 "Just because you have a brain doesn't mean you are conscious;
 just because you are alive doesn't mean you have a brain."
