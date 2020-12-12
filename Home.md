@@ -1,6 +1,6 @@
 Welcome to the autognorics.github.io wiki!
 
-This website rewrites the descriptions of being Alive, Aware, Conscious, Intuitive, Neural, and Living, based on a theory known as the Caveman in the Box. They are redefined to correct the ambiguities about the criteria of life and set the exact paths in creating machine life-forms, not by artificial intelligence nor by machine learning but by aneural autognorics.
+This website rewrites the descriptions of being Alive, Aware, Conscious, Intuitive, Neural, and Living, based on the Caveman in the Box Theory. They are redefined to correct the ambiguities on the criteria of life and set the exact paths in creating machine life-forms, not by artificial intelligence nor by machine learning but by aneural autognorics.
 
 Many of us think that being Alive, with Life, and Living are all one and the same. But according to Lawsin, the author of the Biotronics Project and developer of Autognorics, they are all different and must be defined separately with distinctions. 
 
@@ -44,7 +44,7 @@ On top of this, there are other creatures who are:
 
 Remember, Life is a process. It evolves from being alive to being living.
 
-In the succeeding articles, the new concepts in the creation of a Living Machine are examined:
+In the succeeding articles, the following new concepts in the creation of a Living Machine are examined:
 1. The Sensoric Awareness of a Machine
 2. The Aneural Consciousness of a Machine
 3. The Algorithmic Intelligence of a Machine
