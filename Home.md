@@ -1,6 +1,6 @@
 Welcome to the autognorics.github.io wiki!
 
-This wiki page rewrites the definitions of being Alive, Aware, Conscious, Intuitive, Neural, and Living, based on the Caveman in the Box Theory, Inscription by Design, and the Single Theory of Everything. They are redefined to correct the ambiguities on the criteria of life and set the exact paths in creating machine life-forms, not by artificial intelligence nor by machine learning but by Autognorics, the science of engineered life forms.
+This wiki page rewrites the definitions of being Alive, Aware, Conscious, Intuitive, Aneural, Living, and Life based on the Caveman in the Box Theory, Inscription by Design, and the Single Theory of Everything. They are redefined to correct the ambiguities on the criteria of life and set the exact paths in creating machine life-forms, not by artificial intelligence nor by machine learning but by Autognorics, the science of engineered life forms.
 
 Many of us think that being Alive, with Life, and Living are all one and the same. But according to Lawsin, the author of the Biotronics Project and developer of Autognorics, they are all different and must be defined separately with distinctions. 
 
