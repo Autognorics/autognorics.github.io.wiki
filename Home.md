@@ -42,7 +42,7 @@ On top of this, there are other creatures who are:
 * conscious but not aware, and 
 * conscious but not self-cognizant. 
 
-Remember, Life is a process. It evolves from being alive to being living.
+Remember, Life is a process. It evolves from being alive to being living to having life.
 
 In the succeeding articles, the following new concepts in the creation of a Living Machine are examined:
 1. The Sensoric Awareness of a Machine
@@ -55,4 +55,4 @@ In the succeeding articles, the following new concepts in the creation of a Livi
 8. The Making of a Living Conscious Machine
 
 
-"Life is a process. It evolves from being alive to being living to being with Life." ~ Joey Lawsin
+"Life is an evolutionary process. It emerges from being alive to being living to being with Life." ~ Joey Lawsin
