@@ -47,12 +47,12 @@ Remember, Life is a process. It evolves from being alive to being living.
 In the succeeding articles, the following new concepts in the creation of a Living Machine are examined:
 1. The Sensoric Awareness of a Machine
 2. The Aneural Consciousness of a Machine
-3. The Algorithmic Intelligence of a Machine
-4. The Neural Acknowledgement of a Machine
+3. The Inscriptional Intelligence of a Machine
+4. The Neural Inlearning of a Machine
 5. Intuitive Object and Embedded Inscription
-6. A Brain without the Brain
+6. The Brein Theory: A Brain without the Brain 
 7. The Four Pillars of a Living Machine
-8. The Making of a Living Machine
+8. The Making of a Living Conscious Machine
 
 
-"Life is a process. It evolves from being alive to being living." ~ Joey Lawsin
+"Life is a process. It evolves from being alive to being living to being with Life." ~ Joey Lawsin
